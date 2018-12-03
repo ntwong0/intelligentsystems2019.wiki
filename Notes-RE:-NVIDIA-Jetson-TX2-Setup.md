@@ -41,5 +41,5 @@ Reference: [Jetson Software](https://developer.nvidia.com/embedded/develop/softw
     * What is this: NVIDIA L4T provides the Linux kernel, bootloader, NVIDIA drivers, flashing utilities, sample filesystem, and more for the Jetson platform.
 
 ### Updates and install initial packages
-1. (buildOpenCVTX2)[https://github.com/jetsonhacks/buildOpenCVTX2]
-2. (YOLO-darknet-on-Jetson-TX2)[
+1. [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
+2. [YOLO-darknet-on-Jetson-TX2](https://github.com/ntwong0/YOLO-darknet-on-Jetson-TX2#yolov3-on-jetson-tx2-last-update)
