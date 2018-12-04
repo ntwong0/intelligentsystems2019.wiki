@@ -75,7 +75,9 @@ This may occur if the JetPack script has timed out when attempting to connect to
 #### Updates and install initial packages
 ##### [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
 
-This upgrades OpenCV 3.3.1 from JetPack 3.3 to OpenCV 3.4. For my build process, I used `/home/nvidia/Workspace/opencv-sources` as the sources directory, i.e.
+This upgrades OpenCV 3.3.1 from JetPack 3.3 to OpenCV 3.4. 
+
+For my build process, I used `/home/nvidia/Workspace/opencv-sources` as the sources directory, i.e.
 ```
 ./buildAndPackageOpenCV.sh -s /home/nvidia/Workspace/opencv-sources
 ```
