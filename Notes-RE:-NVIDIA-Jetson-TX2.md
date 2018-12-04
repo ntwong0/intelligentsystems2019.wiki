@@ -5,6 +5,7 @@
 
 ## Back it up
 When a stable image is achieved, [follow these instructions](https://elinux.org/Jetson/TX2_Cloning).
+* The directory referenced on the line "cd into the directory containing the L4T installation package" is `$(JetPack_installation_directory)/64_TX2/Linux_for_Tegra`
 
 ## Procedures
 ### Unboxing and preparing I/O
