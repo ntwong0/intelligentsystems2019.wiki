@@ -7,7 +7,7 @@
 When a stable image is achieved, [follow these instructions](https://elinux.org/Jetson/TX2_Cloning).
 * The directory referenced on the line "cd into the directory containing the L4T installation package" is `$(JetPack_installation_directory)/64_TX2/Linux_for_Tegra`
 
-## Procedures
+## First Time Procedures
 ### Unboxing and preparing I/O
 * Unboxing
     * 1x NVIDIA Jetson TX2 Developer Kit carrier board, with
