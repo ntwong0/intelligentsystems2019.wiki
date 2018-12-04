@@ -3,6 +3,9 @@
 * Avoid pre-production releases as much as possible in order to achieve greatest stability.
 * Treat the environment and all data on the Jetson TX2 as a development environment, and accept the potential of data loss as a fact of life.
 
+## Back it up
+When a stable image is achieved, [follow these instructions](https://elinux.org/Jetson/TX2_Cloning).
+
 ## Procedures
 ### Unboxing and preparing I/O
 * Unboxing
