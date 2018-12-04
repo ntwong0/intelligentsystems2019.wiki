@@ -1,5 +1,5 @@
 ## Change Your Lifestyle
-* Ensure that it is possible to restore to your current development state with frequent `git commit`s and data backups via `rsync` (rsync usage documentation TBA).
+* Ensure that it is possible to restore to your current development state with frequent `git commit`s and data backups via [`rsync`](https://wiki.archlinux.org/index.php/rsync) (rsync usage documentation specific to our use case TBA).
 * Avoid pre-production releases as much as possible in order to achieve greatest stability.
 * Treat the environment and all data on the Jetson TX2 as a development environment, and accept the potential of data loss as a fact of life.
 
