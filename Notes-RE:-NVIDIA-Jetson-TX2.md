@@ -87,4 +87,12 @@ For my build process, I used `/home/nvidia/Workspace/opencv-sources` as the sour
 ##### [YOLO-darknet-on-Jetson-TX2](https://github.com/ntwong0/YOLO-darknet-on-Jetson-TX2#yolov3-on-jetson-tx2-last-update)
 Fast object detection.
 * Don't forget to `source ~/.bashrc` after you `buildOpenCVTX2`
-* I was able to get `tiny-yolov3` to work, but not the full-sized `yolov3`. Likely related to [darknet's #1073](https://github.com/pjreddie/darknet/issues/1073)
+* Instructions for `tiny-yolov3` work out of the box
+* For `yolov3`, as stated in [darknet's issue #1073](https://github.com/pjreddie/darknet/issues/1073), reducing the batch size worked: 
+    1. `cd $(your_workspace)/darknet/cfg`
+    2. `cp yolov3.cfg yolov3-smaller.cfg`
+    3. In `yolov3-smaller.cfg`, replace line 6 `batch=64` with `batch=32`
+    4. Run the following
+```
+./darknet detector demo cfg/coco.data cfg/yolov3-smaller.cfg yolov3.weights "nvcamerasrc ! video/x-raw(memory:NVMM), width=(int)1280, height=(int)720,format=(string)I420, framerate=(fraction)30/1 ! nvvidconv flip-method=0 ! video/x-raw, format=(string)BGRx ! videoconvert ! video/x-raw, format=(string)BGR ! appsink"
+```
