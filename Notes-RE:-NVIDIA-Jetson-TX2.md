@@ -76,7 +76,7 @@ This may occur if the JetPack script has timed out when attempting to connect to
 2. Select "install" in the "Action" column corresponding to "Install on Target".
 
 #### Updates and install initial packages
-##### [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
+##### Follow the instructions stated on the README for [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
 This upgrades OpenCV 3.3.1 from JetPack 3.3 to OpenCV 3.4.1 
 
 For my build process, I used `/home/nvidia/Workspace/opencv-sources` as the sources directory, i.e.
@@ -84,7 +84,7 @@ For my build process, I used `/home/nvidia/Workspace/opencv-sources` as the sour
 ./buildAndPackageOpenCV.sh -s /home/nvidia/Workspace/opencv-sources
 ```
 
-##### [YOLO-darknet-on-Jetson-TX2](https://github.com/ntwong0/YOLO-darknet-on-Jetson-TX2#yolov3-on-jetson-tx2-last-update)
+##### Follow the instructions stated on the README for [YOLO-darknet-on-Jetson-TX2](https://github.com/ntwong0/YOLO-darknet-on-Jetson-TX2#yolov3-on-jetson-tx2-last-update)
 Fast object detection.
 * Don't forget to `source ~/.bashrc` after you `buildOpenCVTX2`
 * Instructions for `tiny-yolov3` work out of the box
