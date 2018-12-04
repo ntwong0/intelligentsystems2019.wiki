@@ -74,7 +74,6 @@ This may occur if the JetPack script has timed out when attempting to connect to
 
 #### Updates and install initial packages
 ##### [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
-
 This upgrades OpenCV 3.3.1 from JetPack 3.3 to OpenCV 3.4.1 
 
 For my build process, I used `/home/nvidia/Workspace/opencv-sources` as the sources directory, i.e.
@@ -83,3 +82,6 @@ For my build process, I used `/home/nvidia/Workspace/opencv-sources` as the sour
 ```
 
 ##### [YOLO-darknet-on-Jetson-TX2](https://github.com/ntwong0/YOLO-darknet-on-Jetson-TX2#yolov3-on-jetson-tx2-last-update)
+Fast object detection.
+* Don't forget to `source ~/.bashrc` after you `buildOpenCVTX2`
+* I was able to get `tiny-yolov3` to work, but not the full-sized `yolov3`. Likely related to [darknet's #1073](https://github.com/pjreddie/darknet/issues/1073)
