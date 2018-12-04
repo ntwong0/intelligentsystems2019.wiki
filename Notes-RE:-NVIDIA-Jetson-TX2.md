@@ -55,8 +55,7 @@ After successfully updating the system software and restarting your Developer Ki
 **NVIDIA** L4T provides the Linux kernel, bootloader, NVIDIA drivers, flashing utilities, sample filesystem, and more for the Jetson platform.
 
 ##### Issues
-1. Keyboard and mouse not working - no USB devices detectable
-
+###### Keyboard and mouse not working - no USB devices detectable
 *Reference: [USB keyboard and mouse not working on Jetson TX2](https://devtalk.nvidia.com/default/topic/1035899/jetson-tx2/usb-keyboard-and-mouse-not-working-on-jetson-tx2)*
 
 This is a symptom of incomplete imaging of the OS onto the Jetson TX2. If the Jetson TX2 is able to achieve network activity via ethernet, attempt to `ssh` into the device, then `ls /lib/firmware`. If the listing does not compare against the host machine's listing at `$(installation_directory_you_specified_in_JetPack....run)/64_TX2/Linux_for_Tegra/rootfs/lib/firmware`, then the issue is caused by faulty file system permissions on the host machine. Please ensure that the installation and download directories are owned by the same user that owns and executes `JetPack-L4T-3.3-linux-x64_b39.run`. 
@@ -66,6 +65,11 @@ If you are attempting to do this from a partition whose file system does not res
 2. Copy `UserMapping` to every `$(NTFS_partition)/.NTFS-3G` directory (and `mkdir` if necessary)
 
 After performing usermap, files and folders created in the NTFS partition by the mapped Linux user account will be owned by the user.
+
+###### CUDA, OpenCV, and other components are not installed
+This may occur if the JetPack script has timed out when attempting to connect to the Jetson TX2. To remedy this, rerun the `JetPack....run` script, but in the "JetPack Components Manager" menu, 
+1. Deselect all components via "Clear Actions", then
+2. Select "install" in the "Action" column corresponding to "Install on Target".
 
 #### Updates and install initial packages
 1. [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
