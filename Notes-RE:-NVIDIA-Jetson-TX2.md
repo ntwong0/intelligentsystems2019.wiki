@@ -73,5 +73,11 @@ This may occur if the JetPack script has timed out when attempting to connect to
 2. Select "install" in the "Action" column corresponding to "Install on Target".
 
 #### Updates and install initial packages
-1. [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
-2. [YOLO-darknet-on-Jetson-TX2](https://github.com/ntwong0/YOLO-darknet-on-Jetson-TX2#yolov3-on-jetson-tx2-last-update)
+##### [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
+
+This upgrades OpenCV 3.3.1 from JetPack 3.3 to OpenCV 3.4. For my build process, I used `/home/nvidia/Workspace/opencv-sources` as the sources directory, i.e.
+```
+./buildAndPackageOpenCV.sh -s /home/nvidia/Workspace/opencv-sources
+```
+
+##### [YOLO-darknet-on-Jetson-TX2](https://github.com/ntwong0/YOLO-darknet-on-Jetson-TX2#yolov3-on-jetson-tx2-last-update)
