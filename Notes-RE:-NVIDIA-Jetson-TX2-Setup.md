@@ -37,9 +37,13 @@
 #### Update to the latest production release Linux for Tegra (L4T) via JetPack 
 Reference: [Jetson Software](https://developer.nvidia.com/embedded/develop/software)
 * [JetPack 3.3](https://developer.nvidia.com/embedded/downloads#?search=jetpack%203.3)
-    * What is this: NVIDIA JetPack SDK is the most comprehensive solution for building AI applications. Use the JetPack installer to flash your Jetson Developer Kit with the latest OS image, to install developer tools for both the host PC and Developer Kit, and to install the libraries and APIs, samples, and documentation needed to jumpstart your development environment.
+    * What this is:
+
+*NVIDIA* JetPack SDK is the most comprehensive solution for building AI applications. Use the JetPack installer to flash your Jetson Developer Kit with the latest OS image, to install developer tools for both the host PC and Developer Kit, and to install the libraries and APIs, samples, and documentation needed to jumpstart your development environment.
 * [Linux for Tegra 28.2.1](https://developer.nvidia.com/embedded/linux-tegra-r2821), included in JetPack 3.3
-    * What is this: NVIDIA L4T provides the Linux kernel, bootloader, NVIDIA drivers, flashing utilities, sample filesystem, and more for the Jetson platform.
+    * What this is: 
+
+*NVIDIA* L4T provides the Linux kernel, bootloader, NVIDIA drivers, flashing utilities, sample filesystem, and more for the Jetson platform.
 
 #### Updates and install initial packages
 1. [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
