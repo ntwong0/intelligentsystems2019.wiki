@@ -13,7 +13,7 @@
     * 2x Wi-Fi Antennas
     * 1x Power Cable (IEC 60320-C13)
     * 1x Power Supply (line AC to 19VDC at 4.74A, 90W max)
-    * (not used) 1x USB Micro-B to USB A cable
+    * (needed to update the system image via JetPack) 1x USB Micro-B to USB A cable
     * (not used) 1x USB Micro-B to Female USB A cable
 * Additional peripheral components for I/O
     * 1x HDMI cable and display
