@@ -23,7 +23,7 @@
 ### First-time powering on
 1. Plug in peripherals
 2. Plug in power
-3. Press and hold power button (denoted POWER BTN) until indicator LEDs illuminate, then release 
+3. Press and hold power button (labeled **POWER BTN**) until indicator LEDs illuminate, then release 
 4. Toggle the keyboard's NumLock/CapsLock/ScrollLock key until the indicator illuminates
 5. At this point, if the HDMI display does *not* show text, disconnect and reconnect the HDMI cable. 
     * If the display still does not show text, the system may be dead.
@@ -44,6 +44,14 @@ Reference: [Jetson Software](https://developer.nvidia.com/embedded/develop/softw
     * What this is: 
 
 **NVIDIA** L4T provides the Linux kernel, bootloader, NVIDIA drivers, flashing utilities, sample filesystem, and more for the Jetson platform.
+
+* Placing Jetson TX2 in Force USB Recovery Mode (necessary to flash OS image from JetPack onto TX2)
+    1. Power down the device. If connected, remove the AC adapter from the device. The device **MUST** be powered **OFF**, not in a suspend or sleep state.
+    2. Connect the Micro-B plug on the USB cable to the Recovery (USB Micro-B) Port on the device (labeled **USB0**) and the other end to an available USB port on the host PC.
+    3. Connect the power adapter to the device.
+    4. Starting with the system powered off, press and release the power button (labeled **POWER BTN**); press and hold the recovery force button (labeled **REC**); while depressing the recovery force button, press and release the reset button (labeled **RST**); wait two seconds and release the recovery force button.
+        * Note: When in Force USB Recovery Mode, the system will not boot up (nothing appears on display or serial port).
+    * After successfully updating the system software and restarting your Developer Kit, the system continues through the boot up process.
 
 #### Updates and install initial packages
 1. [buildOpenCVTX2](https://github.com/ntwong0/buildOpenCVTX2)
